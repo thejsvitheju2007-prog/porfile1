@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | THEJASVI H M</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="brand" href="index.html">THEJASVI H M</a>
+      <button id="menuBtn" type="button" aria-label="Menu">&#9776;</button>
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html" class="active">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="project.html">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="card">
+      <h1>Thejasvi H M</h1>
+      <p>thejsvitheju2007@gmail.com | +91 9008XXXXXX | Hassan</p>
+      <button id="printBtn" class="btn" type="button">Print Resume</button>
+
+      <h2>Career Objective</h2>
+      <p>To get an entry-level software role where I can use my skills and continue to learn.</p>
+
+      <h2>Educational Qualifications</h2>
+      <div class="scroll">
+        <table>
+          <tr><th>Course</th><th>Institution</th><th>Year</th><th>Score</th></tr>
+          <tr><td>B.E.</td><td>RAJEEV INSTITUTE OF TECHNOLOGY,HASSAN</td><td>2025 - Present</td>
+            <td>8.0 CGPA</td></tr>
+          <tr><td>Diploma - CSE</td><td>Smt L. V.(Government)POLYTECHINC HASSAN</td>
+            <td>2023-2025</td><td>80.70%</td></tr>
+          <tr><td>SSLC / 10th</td><td>GOVERNMENT HIGH SCHOOL POOMAGAME</td>
+            <td>2019-2022</td><td>93.44%</td></tr>
+        </table>
+      </div>
+
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>Languages:</strong> C, Python, Java</li>
+        <li><strong>Web:</strong> HTML, CSS, JavaScript, jQuery</li>
+        <li><strong>Database:</strong> MySQL</li>
+      </ul>
+
+      
+
+    
+    <h2>Achievements</h2>
+      <ul>
+        <li>Participated in college technical activities.</li>
+        <li>Completed academic web development projects.</li>
+        <li>Interested in learning new technologies.</li>
+      </ul>
+
+    <section class="card">
+    <h2>My Projects</h2>
+
+    <h3>Event Registration Website</h3>
+
+    <p>
+       Online platform for students to view events
+       and register online.
+    </p>
+
+    <a class="btn" href="project.html">
+       View Project Details
+    </a>
+</section>
+
+
+    
+<section class="card" id="contact">
+  <h2>Contact Me</h2>
+  <p>Feel free to contact me. I would love to hear from you!</p>
+
+  <form id="contactForm">
+    <label>Your Name</label>
+    <input type="text" name="name" placeholder="Enter your name" required><br><br>
+
+    <label>Your Email</label>
+    <input type="email" name="email" placeholder="Enter your email" required><br><br>
+
+    <label>Subject</label>
+    <input type="text" name="title" placeholder="Enter subject" required><br><br>
+
+    <label>Message</label>
+    <textarea name="message" placeholder="Write your message" required></textarea><br><br>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+
+
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Thejasvi H M</p>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
